@@ -140,3 +140,10 @@ After the Fetch Cycle ($T_1$ and $T_2$), the Instruction Decoder reads the 4-bit
 3. Program the desired instructions and data into the RAM module using the input switches/logic states.
 
 4. Click **Play (Run Simulation)** to start the clock and observe the execution on the bus probes and 7-segment displays.
+
+## Contributors
+
+Developed by **Team Boole** using **Proteus Design Suite**.
+
+- **[Masukur Rahman Mubin](https://github.com/Mubin13)**
+- **[Raofur Rahman Uday](https://github.com/uday21220)**
