@@ -6,7 +6,7 @@
 
 An 8-bit **SAP-1 (Simple-As-Possible)** computer architecture designed and simulated in **Proteus**. Building upon the classic SAP-1 design, this project introduces extended control and memory capabilities—including RAM write support (`STA`), unconditional branching (`JMP`), and conditional branching (`JZ`) using a Zero Flag—allowing the computer to run loops and more complex programs.
 
-## Circuit Schematic
+## Circuit Schematic..
 
 ![SAP-1 Computer Schematic](images/sap1-schematic.png)
 
